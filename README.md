@@ -6,8 +6,11 @@
 
 I build business-critical web applications with a strong focus on scalable frontend architecture, secure API integration and automated delivery workflows.
 
-[![GitHub](https://img.shields.io/badge/GitHub-BdSouf-181717?style=for-the-badge&logo=github)](https://github.com/BdSouf)
-![Open to opportunities](https://img.shields.io/badge/Open_to-Full--Stack_%26_DevOps_roles-0A66C2?style=for-the-badge)
+<p>
+  <a href="#professional-profile">Professional Profile</a> ·
+  <a href="#core-expertise">Core Expertise</a> ·
+  <a href="#selected-work">Selected Work</a>
+</p>
 
 </div>
 
