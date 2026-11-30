@@ -46,7 +46,7 @@
 
 ## Featured projects
 
-### [La7ya Store](https://github.com/BdSouf/parfums_store-)
+### [Perfume Store](https://github.com/BdSouf/parfums_store-)
 
 A bilingual French/Arabic perfume-store MVP with a customer journey and an administration area. It includes product discovery, search and filters, favorites, comparison, checkout simulation, loyalty features and local data persistence.
 
