@@ -2,7 +2,7 @@
 
 # Soufiane Baddah
 
-### Full-Stack Developer · TypeScript / Next.js · Java / Spring Boot · DevOps
+### Full-Stack Developer · React js /TypeScript / Next.js · Java / Spring Boot · DevOps
 
 I build business-critical web applications with a strong focus on scalable frontend architecture, secure API integration and automated delivery workflows.
 
